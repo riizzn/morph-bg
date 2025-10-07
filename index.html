@@ -1,0 +1,35 @@
+<!doctype html> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /> 
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Responsive design -->
+    <title>gradient</title> <!-- Page title -->
+  </head>
+  <body>
+    <div class="gradient-bg"> <!-- Full-screen gradient background -->
+
+      <svg xmlns="http://www.w3.org/2000/svg"> <!-- SVG definitions (for filters) -->
+        <defs>
+          <filter id="goo"> <!-- Gooey effect filter -->
+            <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" /> <!-- Blur the element -->
+            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" result="goo" /> <!-- Make blur merge like liquid -->
+            <feBlend in="SourceGraphic" in2="goo" /> <!-- Blend original element with goo effect -->
+          </filter>
+        </defs>
+      </svg>
+
+      <div class="gradients-container"> <!-- Container for all animated circles -->
+        <div class="g1"></div> <!-- Circle 1 -->
+        <div class="g2"></div> <!-- Circle 2 -->
+        <div class="g3"></div> <!-- Circle 3 -->
+        <div class="g4"></div> <!-- Circle 4 -->
+        <div class="g5"></div> <!-- Circle 5 -->
+        <div class="interactive"></div> <!-- Mouse-interactive layer -->
+      </div>
+
+    </div>
+    
+    <script type="module" src="/src/main.ts"></script> <!-- Main JS/TS file for animation -->
+  </body>
+</html>
