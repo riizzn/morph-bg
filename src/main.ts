@@ -23,10 +23,10 @@ document.addEventListener("DOMContentLoaded", (): void => {
     // It moves the bubble closer to the target X position
     // curX += (tgX - curX) means:
     //   "take the difference between mouse and bubble, and add it to current position"
-    curX += (tgX - curX);
+    curX += (tgX - curX)/20;
 
     // Update the current Y position similarly
-    curY += (tgY - curY);
+    curY += (tgY - curY)/20;
 
     // Apply the new position to the bubble
     // transform: translate(x, y) moves the element on screen
